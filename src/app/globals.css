@@ -1,0 +1,12 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --chart-actual: #2563eb;
+  --chart-forecast: #16a34a;
+}
+
+body {
+  @apply bg-slate-50 text-slate-900 antialiased;
+}
